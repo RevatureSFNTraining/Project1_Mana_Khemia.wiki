@@ -13,9 +13,9 @@
 * Struggles: None
 * Plans: Study for PD1, take practice test, and study for QC
 ### Rodolfo
-* Update: Studying for PD1 and QC/quizzes next week
+* Update: Studying for QC
 * Struggles: None
-* Plans: Retake PD1 practice exam
+* Plans: Take PD1 practice exam
 ### Clayten
 * Update: pd1 studying
 * Struggles: sick so its hard to focus
