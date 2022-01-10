@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Retake PD1 practice exam
 ### Clayten
-* Update: 
-* Struggles: 
-* Plans: 
+* Update: pd1 studying
+* Struggles: sick so its hard to focus
+* Plans: to study more on the pd1
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
