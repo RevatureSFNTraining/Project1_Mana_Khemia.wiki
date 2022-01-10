@@ -9,9 +9,9 @@
 * Struggles: None.
 * Plans: to take the Second practice exam for PD1, Prepare for QC, Start work on P1.
 ### Conner
-* Update: Reviewed LWC trailhead and PD1 material
+* Update: Reviewed LWC trailhead/content and PD1 material
 * Struggles: None
-* Plans: Study for PD1, take practice test, schedule first PD1, and study for QC/assessments
+* Plans: Study for PD1, take practice test, and study for QC
 ### Rodolfo
 * Update: Studying for PD1 and QC/quizzes next week
 * Struggles: None
