@@ -5,9 +5,9 @@
 * Struggles: N/A, steady progress
 * Plans: Studying more for PD1 and taking more practice exams
 ### Payal
-* Update: Studied for PD1.
+* Update: Studied for PD1, Reviewed last week notes.
 * Struggles: None.
-* Plans: to take the Second practice exam for PD1, Prepare for QC, Start work on P1.
+* Plans: to study more for PD1, Start work on P1.
 ### Conner
 * Update: Reviewed LWC trailhead/content and PD1 material
 * Struggles: None
