@@ -15,7 +15,7 @@
 ### Rodolfo
 * Update: Studying for QC
 * Struggles: None
-* Plans: Take PD1 practice exam
+* Plans: Take PD1 practice exam and continue studying for PD1
 ### Clayten
 * Update: pd1 and QC studying
 * Struggles: sick so its hard to focus
