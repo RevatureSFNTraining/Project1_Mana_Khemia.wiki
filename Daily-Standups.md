@@ -13,7 +13,7 @@
 * Struggles: None
 * Plans: Study for PD1, take practice test, and start thinking about P1
 ### Rodolfo
-* Update: Studying for QC
+* Update: Studying material
 * Struggles: None
 * Plans: Take PD1 practice exam and continue studying for PD1
 ### Clayten
