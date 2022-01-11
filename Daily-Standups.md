@@ -1,8 +1,8 @@
-# Jan 10th, 2022
+# Jan 11th, 2022
 
 ### Zain
-* Update: Studied for PD1 and took more practice exams
-* Struggles: UI is hard
+* Update: Studied for PD1 and took more practice exams, study for QC
+* Struggles: N/A, steady progress
 * Plans: Studying more for PD1 and taking more practice exams
 ### Payal
 * Update: Studied for PD1.
