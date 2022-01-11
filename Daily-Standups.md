@@ -17,7 +17,7 @@
 * Struggles: None
 * Plans: Take PD1 practice exam
 ### Clayten
-* Update: pd1 studying
+* Update: pd1 and QC studying
 * Struggles: sick so its hard to focus
 * Plans: to study more on the pd1
 
