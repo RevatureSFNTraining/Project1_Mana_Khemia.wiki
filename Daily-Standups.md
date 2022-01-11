@@ -9,9 +9,9 @@
 * Struggles: None.
 * Plans: to study more for PD1, Start work on P1.
 ### Conner
-* Update: Reviewed LWC trailhead/content and PD1 material
+* Update: Reviewed content for mega QC
 * Struggles: None
-* Plans: Study for PD1, take practice test, and study for QC
+* Plans: Study for PD1, take practice test, and start thinking about P1
 ### Rodolfo
 * Update: Studying for QC
 * Struggles: None
