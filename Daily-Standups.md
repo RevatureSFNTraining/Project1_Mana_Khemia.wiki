@@ -1,8 +1,8 @@
-# Jan 11th, 2022
+# Jan 12th, 2022
 
 ### Zain
-* Update: Studied for PD1 and took more practice exams, study for QC
-* Struggles: N/A, steady progress
+* Update: Studied for PD1 and took more practice exams, started work on P1
+* Struggles: Have to work with a new business model for P1
 * Plans: Studying more for PD1 and taking more practice exams
 ### Payal
 * Update: Studied for PD1, Reviewed last week notes.
