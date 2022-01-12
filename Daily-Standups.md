@@ -9,9 +9,9 @@
 * Struggles: Need to study more for PD1.
 * Plans: to Start thinking about P1.
 ### Conner
-* Update: Reviewed content for mega QC
+* Update: Reviewed PD1 content and took practice exam 2
 * Struggles: None
-* Plans: Study for PD1, take practice test, and start thinking about P1
+* Plans: Study for PD1 and start P1
 ### Rodolfo
 * Update: Studying material and went over p1 requirements
 * Struggles: None
