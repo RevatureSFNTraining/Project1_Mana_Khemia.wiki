@@ -5,9 +5,9 @@
 * Struggles: Have to work with a new business model for P1
 * Plans: Studying more for PD1 and taking more practice exams
 ### Payal
-* Update: Studied for PD1, Reviewed last week notes.
-* Struggles: None.
-* Plans: to study more for PD1, Start work on P1.
+* Update: Studied for PD1.
+* Struggles: Need to study more for PD1.
+* Plans: to Start thinking about P1.
 ### Conner
 * Update: Reviewed content for mega QC
 * Struggles: None
