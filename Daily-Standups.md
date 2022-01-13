@@ -1,4 +1,4 @@
-# Jan 12th, 2022
+# Jan 13th, 2022
 
 ### Zain
 * Update: Studied for PD1 and took more practice exams, started work on P1
