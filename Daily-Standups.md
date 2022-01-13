@@ -5,9 +5,9 @@
 * Struggles: Have to work with a new business model for P1
 * Plans: Studying more for PD1 and taking more practice exams
 ### Payal
-* Update: Studied for PD1.
-* Struggles: Need to study more for PD1.
-* Plans: to Start thinking about P1.
+* Update: Took second practice exam for PD1.
+* Struggles: Understanding P1.
+* Plans: Start P1, Study for P1.
 ### Conner
 * Update: Reviewed PD1 content and took practice exam 2
 * Struggles: None
