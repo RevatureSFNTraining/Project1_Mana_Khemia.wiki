@@ -13,9 +13,9 @@
 * Struggles: None
 * Plans: Study for PD1 and start P1
 ### Rodolfo
-* Update: Studying material and went over p1 requirements
+* Update: Studying material for PD1 and project 1
 * Struggles: None
-* Plans: Take PD1 practice exam and continue studying for PD1
+* Plans: Continue studying for PD1
 ### Clayten
 * Update: pd1 studying
 * Struggles: still sick but beginning to recover
