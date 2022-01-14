@@ -1,9 +1,9 @@
-# Jan 13th, 2022
+# Jan 14th, 2022
 
 ### Zain
 * Update: Studied for PD1 and took more practice exams, started work on P1
-* Struggles: Have to work with a new business model for P1
-* Plans: Studying more for PD1 and taking more practice exams
+* Struggles: Have to work with a new business model for P1, also I'm sick with COVID atm
+* Plans: My PD1 exam is today
 ### Payal
 * Update: Took second practice exam for PD1.
 * Struggles: Understanding P1.
