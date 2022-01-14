@@ -15,7 +15,7 @@
 ### Rodolfo
 * Update: Studying material for PD1 and project 1
 * Struggles: None
-* Plans: Continue studying for PD1
+* Plans: Continue studying for PD1 and start project 1
 ### Clayten
 * Update: pd1 studying
 * Struggles: still sick but beginning to recover
