@@ -5,9 +5,9 @@
 * Struggles: Have to work with a new business model for P1, also I'm sick with COVID atm
 * Plans: My PD1 exam is today
 ### Payal
-* Update: Took second practice exam for PD1.
+* Update: Studying for PD1, Reviewed notes.
 * Struggles: Understanding P1.
-* Plans: Start P1, Study for P1.
+* Plans: to take another practice exam for PD1.
 ### Conner
 * Update: Reviewed this week's content and started P1
 * Struggles: None
