@@ -9,9 +9,9 @@
 * Struggles: Understanding P1.
 * Plans: to take another practice exam for PD1.
 ### Conner
-* Update: Reviewed this week's content and started P1
-* Struggles: None
-* Plans: Study for PD1, continue work on P1, and review this week's content
+* Update: Reviewed this week's content, studied for PD1, and started P1
+* Struggles: Time management
+* Plans: Study for PD1, take practice exams, continue work on P1, and study for QC
 ### Rodolfo
 * Update: Studying material for PD1 and project 1
 * Struggles: None
