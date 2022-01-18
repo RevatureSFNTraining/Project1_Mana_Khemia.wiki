@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Continue studying for PD1 and start project 1
 ### Clayten
-* Update: pd1 studying
-* Struggles: still sick but beginning to recover
+* Update: pd1 studying started p1
+* Struggles: 
 * Plans: to study more on the pd1 start to plan p1
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
