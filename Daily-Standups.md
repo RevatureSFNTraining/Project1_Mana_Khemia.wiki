@@ -5,9 +5,9 @@
 * Struggles: Still sick with COVID
 * Plans: Finish P1
 ### Payal
-* Update: Studying for PD1, Reviewed notes.
-* Struggles: Understanding P1.
-* Plans: to take another practice exam for PD1.
+* Update: Studying for PD1.
+* Struggles: Working on p1.
+* Plans: to complete p1.
 ### Conner
 * Update: Reviewed this week's content, studied for PD1, and started P1
 * Struggles: Time management
