@@ -1,9 +1,9 @@
-# Jan 14th, 2022
+# Jan 18th, 2022
 
 ### Zain
-* Update: Studied for PD1 and took more practice exams, started work on P1
-* Struggles: Have to work with a new business model for P1, also I'm sick with COVID atm
-* Plans: My PD1 exam is today
+* Update: Took PD1 exam but didn't pass, still sick with COVID, finished most Experience Cloud things for P1
+* Struggles: Still sick with COVID
+* Plans: Finish P1
 ### Payal
 * Update: Studying for PD1, Reviewed notes.
 * Struggles: Understanding P1.
