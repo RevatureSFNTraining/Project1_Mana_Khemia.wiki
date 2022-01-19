@@ -17,8 +17,8 @@
 * Struggles: None
 * Plans: Continue studying for PD1 and work on project 1
 ### Clayten
-* Update: pd1 studying started p1
-* Struggles: 
-* Plans: to study more on the pd1 start to plan p1
+* Update: Worked on p1 
+* Struggles: none
+* Plans: finish p1 and presentation slides
 
 ![Granblue Fantasy sticker: 'Good Work!'](https://i.imgur.com/mdWWRks.png)
