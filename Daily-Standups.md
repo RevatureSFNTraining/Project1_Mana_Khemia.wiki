@@ -6,7 +6,7 @@
 * Plans: Finish P1
 ### Payal
 * Update: Studying for PD1.
-* Struggles: Working on p1.
+* Struggles: Managing Time.
 * Plans: to complete p1.
 ### Conner
 * Update: Took first attempt at PD1, need to review weaker topics and take again, worked on P1
