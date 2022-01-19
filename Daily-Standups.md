@@ -1,8 +1,8 @@
-# Jan 18th, 2022
+# Jan 19th, 2022
 
 ### Zain
-* Update: Took PD1 exam but didn't pass, still sick with COVID, finished most Experience Cloud things for P1
-* Struggles: Still sick with COVID
+* Update: Finished most Experience Cloud and programmatic things for P1
+* Struggles: Still a bit sick with COVID
 * Plans: Finish P1
 ### Payal
 * Update: Studying for PD1.
